@@ -9,5 +9,7 @@ public class metodoPagamento {
     private String statusTransacao;
 
     // Metodos da classe, usados para operações.
-
+    public boolean processarPagamentoTransacao(){
+        return true;
+    };
 }
