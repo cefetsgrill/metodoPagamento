@@ -21,9 +21,7 @@ public class metodoPagamento {
     //endregion
 
     // Metodos da classe, usados para operações.
-    public boolean processarPagamentoTransacao(){
-        return true;
-    }
+    public void processarPagamentoTransacao() {}
 
     //region Getters e Setters.
     public int getIdTransacao() {
@@ -56,6 +54,7 @@ public class metodoPagamento {
     public void setStatusTransacao(String statusTransacao){
         this.statusTransacao = statusTransacao;
     }
+
     //endregion
 
 
