@@ -1,3 +1,4 @@
-public interface MetodoPagamento {
-    void processarPagamento(double valorTotal);
+public class MetodoPagamento {
+    void processarPagamento(double valorTotal){
+    };
 }
