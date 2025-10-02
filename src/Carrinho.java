@@ -35,7 +35,6 @@ public class Carrinho {
             IO.println("-------------------------------------------------");
         }
         System.out.printf("Valor total do carrinho: %.2f\n", calcularPrecototal());
-        IO.println("-------------------------------------------------");
     }
 
 }
