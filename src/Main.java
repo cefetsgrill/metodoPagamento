@@ -37,6 +37,7 @@
                 break;
             case 5:
                 processarCompra(scan, menu,carrinho);
+                break;
             default:
                 IO.println("Opção Inválida.");
                 break;
@@ -128,12 +129,24 @@ public static void processarPedidoHamburguer(Scanner scan, Menu menu, Carrinho c
             IO.println(">>>> Voltando ao menu principal.......");
             break;
         case 1:
+            IO.println("Qual quantidade você deseja? ");
+            quantidade = scan.nextInt();
+            Produto xBacon = new Produto("X-Bacon",301,32.99, quantidade);
+            carrinho.adicionarProduto(xBacon);
             IO.println(">>>>>>>> X-Bacon adicionado ao carrinho. ");
             break;
         case 2:
+            IO.println("Qual quantidade você deseja? ");
+            quantidade = scan.nextInt();
+            Produto xTudo = new Produto("X-Tudo",302,42.99, quantidade);
+            carrinho.adicionarProduto(xTudo);
             IO.println(">>>>>>>> X-Tudo adicionado ao carrinho. ");
             break;
         case 3:
+            IO.println("Qual quantidade você deseja? ");
+            quantidade = scan.nextInt();
+            Produto xEgg = new Produto("X-Egg",303,30.99, quantidade);
+            carrinho.adicionarProduto(xEgg);
             IO.println(">>>>>>>> X-Egg adicionado ao carrinho. ");
             break;
         default:
@@ -144,5 +157,18 @@ public static void processarPedidoHamburguer(Scanner scan, Menu menu, Carrinho c
 
 public static void processarCompra(Scanner scan,Menu menu, Carrinho carrinho) {
     menu.finalizarCompraSubMenu();
+    IO.print("Digite sua opção: ");
+    int opcaoSubMenu = scan.nextInt();
+    // Criação do obbjeto metodoPagamento para definição da forma de pagar.
+    Pix pix = new Pix();
+    switch (opcaoSubMenu) {
+        case 1:
+            pix.processarPagamento(carrinho.calcularPrecototal());
+            carrinho.limparCarrinho();
+            break;
+        default:
+            IO.println("Opção inválida.");
+            break;
+    }
 
 }
