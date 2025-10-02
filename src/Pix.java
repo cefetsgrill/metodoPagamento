@@ -16,8 +16,8 @@ public class Pix extends MetodoPagamento  {
 
         // Printa que o pagamento foi feito com sucesso.
         try{
-            // Gera um sleep/delay de 2 segundos para fingir um processamento do pagamento.
-            Thread.sleep(2000);
+            // Gera um sleep/delay de 5 segundos para fingir um processamento do pagamento.
+            Thread.sleep(5000);
         } catch (InterruptedException e) {
             IO.println("Ocorreu um erro durante o processo.......");
             e.printStackTrace();
